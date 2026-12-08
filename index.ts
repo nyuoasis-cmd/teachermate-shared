@@ -42,7 +42,6 @@ export { FocusTrap } from './components/FocusTrap';
 export { RouteScrollTop } from './components/RouteScrollTop';
 export { DirtyGuardProvider, useDirtyGuardContext } from './components/useDirtyGuard';
 export { BackToSessions } from './components/BackToSessions';
-export { DemoSessionShell, useDemoSession, DEFAULT_DEMO_LIFETIME_NOTE } from './components/DemoSessionShell';
 export { RestoreToast } from './components/RestoreToast';
 export { ExitGuardModal } from './components/ExitGuardModal';
 
@@ -79,7 +78,6 @@ export type { VerdictGroupProps, VerdictValue, VerdictOption, VerdictTone } from
 export type { FocusTrapProps } from './components/FocusTrap';
 export type { DirtyGuardValue, DirtyGuardProviderProps } from './components/useDirtyGuard';
 export type { BackToSessionsAudience, BackToSessionsProps } from './components/BackToSessions';
-export type { DemoSessionShellProps } from './components/DemoSessionShell';
 export type { RestoreToastProps, RestoreToastSource } from './components/RestoreToast';
 export type { ExitGuardModalProps, ExitGuardAudience, ExitGuardModalGuardProps } from './components/ExitGuardModal';
 export type { SessionsHeaderProps } from './components/sessions/SessionsHeader';
