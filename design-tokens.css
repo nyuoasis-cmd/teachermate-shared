@@ -18,7 +18,8 @@
  * 정본 동기화: 2026-07-15 — 2026-04-11 고착 상태에서 한결 v1.5로 갱신.
  *   - §9.C-1 Outfit 제거 (--font-heading: 'Outfit' → var(--font-body))
  *   - §9.B-2 Wave 1/2/3 semantic 토큰 29종 신설분 반영
- *   - 패키지 고유 sticky 클래스 3종(.demo-sticky/.carry-sticky/.section-sticky)은 하단 보존
+ *   - 패키지 고유 sticky 클래스(.carry-sticky/.section-sticky)는 하단 보존
+ *   - 2026-12-08: .demo-sticky(시연 띠) 삭제 — DESIGN-POLICY §9.H-14 v2.5·v2.6 시연 띠 금지 · 쓰는 앱 0곳
  */
 
 @theme {
@@ -193,19 +194,10 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-text-primary);
 }
 
-/* ===== 시연 모드 sticky (DESIGN-POLICY §9.H-14 / DemoSessionShell 전용) ===== */
-.demo-sticky {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: rgb(254 243 199); /* amber-100 */
-  border-bottom: 1px solid rgb(252 211 77); /* amber-300 */
-}
-
 /* ===== Step 사이 carry-over sticky (sprint Step 3·4·5 상단) ===== */
 .carry-sticky {
   position: sticky;
-  top: 48px; /* demo-sticky 아래 */
+  top: 48px; /* 옛 demo-sticky 높이만큼 — 값은 그대로 둔다(쓰는 앱 화면이 바뀌지 않게) */
   z-index: 40;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
